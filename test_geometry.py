@@ -1,5 +1,3 @@
-"""60 проверок модулей Geometric Lib. Запуск: py test_geometry.py"""
-
 import unittest
 
 import circle
@@ -26,8 +24,6 @@ class CircleTestCase(unittest.TestCase):
 
     def test_perimeter_fraction(self):
         self.assertAlmostEqual(circle.perimeter(0.5), 3.1415926536)
-
-    # Проверки аргументов и больших чисел
     def test_area_negative(self):
         with self.assertRaises(ValueError):
             circle.area(-5)
@@ -88,7 +84,6 @@ class RectangleTestCase(unittest.TestCase):
     def test_perimeter_fraction(self):
         self.assertEqual(rectangle.perimeter(2.5, 4), 13)
 
-    # Проверки аргументов и больших чисел
     def test_area_negative(self):
         for args in (
             (-5, 4),
@@ -181,7 +176,6 @@ class SquareTestCase(unittest.TestCase):
     def test_perimeter_fraction(self):
         self.assertEqual(square.perimeter(2.5), 10)
 
-    # Проверки аргументов и больших чисел
     def test_area_negative(self):
         with self.assertRaises(ValueError):
             square.area(-5)
@@ -240,7 +234,7 @@ class TriangleTestCase(unittest.TestCase):
     def test_perimeter_fraction(self):
         self.assertEqual(triangle.perimeter(2.5, 3, 4), 9.5)
 
-    # Проверки аргументов и больших чисел
+
     def test_area_negative(self):
         for args in (
             (-5, 4),
